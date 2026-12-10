@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Local attendance data and biometric images (do not commit personal data)
+attendance.db
+attendance.db-journal
+attendance.db-wal
+attendance.db-shm
+known_faces/*
+!known_faces/.gitkeep
+
+# Generated reports
+*.csv
