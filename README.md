@@ -17,10 +17,15 @@ An AI-powered attendance application built with **Python, OpenCV, face-recogniti
 
 ```text
 ai-face-recognition-attendance-system/
+├── demo/
+│   └── face-recognition-demo.mp4
+├── screenshots/
+│   └── attendance-report.png
 ├── attendance_system.py   # Live face recognition and attendance
 ├── register_face.py       # Register people and face samples
 ├── view_reports.py        # View and export attendance reports
 ├── requirements.txt       # Python dependencies
+├── README.md
 ├── .gitignore             # Excludes local database and face images
 └── known_faces/
     └── .gitkeep           # Keep the empty folder in Git
@@ -157,6 +162,18 @@ Recognition confidence is a simple display score derived from face distance; it 
 ## 📌 Limitations
 
 This is a prototype for learning and demonstration. Lighting, camera quality, pose, and face-image quality can affect recognition. Face recognition can make mistakes; do not use this project as the sole basis for consequential attendance or identity decisions.
+
+## 🎥 Project Demo
+
+Watch the AI Face Recognition Attendance System in action.
+
+[▶️ Watch / Download Demo Video](demo/face-recognition-demo.mp4)
+
+## 📸 Attendance Report
+
+The system records attendance with the person's name, date, time, and status.
+
+![Attendance Report](screenshots/attendance-report.png)
 
 ---
 
